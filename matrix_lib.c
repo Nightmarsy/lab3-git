@@ -1,8 +1,4 @@
-#ifdef _WIN32
-#define EXPORT __declspec(dllexport)
-#else
 #define EXPORT
-#endif
 
 /* Библиотека для работы с матрицей B(8x5): поиск экстремумов и их индексов */
 #include <stdio.h>
